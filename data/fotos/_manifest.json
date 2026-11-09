@@ -5557,8 +5557,8 @@
   "5222302": "90002073692"
  },
  "ultima_execucao": {
-  "novas": 6,
-  "mantidas": 5548,
+  "novas": 0,
+  "mantidas": 5554,
   "ufs": {
    "AC/2024": "sem alterações",
    "AL/2024": "sem alterações",
@@ -5576,16 +5576,16 @@
    "PB/2024": "sem alterações",
    "PE/2024": "sem alterações",
    "PI/2024": "sem alterações",
-   "PR/2024": "1/1 via range, ~2.6 MB, 11s",
-   "RJ/2024": "1/1 via range, ~1.5 MB, 8s",
+   "PR/2024": "sem alterações",
+   "RJ/2024": "sem alterações",
    "RN/2024": "sem alterações",
    "RO/2024": "sem alterações",
    "RR/2024": "sem alterações",
-   "RS/2024": "1/1 via range, ~2.2 MB, 8s",
+   "RS/2024": "sem alterações",
    "SC/2024": "sem alterações",
    "SE/2024": "sem alterações",
-   "SP/2024": "2/2 via range, ~5.7 MB, 11s",
-   "TO/2024": "1/1 via range, ~0.6 MB, 6s"
+   "SP/2024": "sem alterações",
+   "TO/2024": "sem alterações"
   },
   "interrompido": false
  },
