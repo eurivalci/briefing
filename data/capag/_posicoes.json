@@ -1439,5 +1439,122 @@
    }
   },
   "versao": 2
+ },
+ "b8741b7d-e31c-4471-8790-8b094922840b": {
+  "modificado": "2026-11-23T18:37:28.018224",
+  "arquivo": "2026-06-01.json",
+  "layout": {
+   "aba": "Prévia da CAPAG",
+   "linhas": 5568,
+   "abas": [
+    {
+     "aba": "Prévia da CAPAG",
+     "com_nota": true,
+     "linhas": 5568
+    },
+    {
+     "aba": "CAPAG Ano Base 2024",
+     "com_nota": true,
+     "linhas": 5567
+    },
+    {
+     "aba": "CAPAG Ano Base 2025",
+     "com_nota": true,
+     "linhas": 5567
+    },
+    {
+     "aba": "Datalake",
+     "com_nota": false,
+     "linhas": 0
+    },
+    {
+     "aba": "DCA_Ultimo_Exercicio",
+     "com_nota": false,
+     "linhas": 0
+    },
+    {
+     "aba": "DCA_Penultimo_Exercicio",
+     "com_nota": false,
+     "linhas": 0
+    },
+    {
+     "aba": "RGF_Ultimo_Exercicio",
+     "com_nota": false,
+     "linhas": 0
+    },
+    {
+     "aba": "RGF_Penultimo_Exercicio",
+     "com_nota": false,
+     "linhas": 0
+    },
+    {
+     "aba": "RREO_Ultimo_Exercicio",
+     "com_nota": false,
+     "linhas": 0
+    },
+    {
+     "aba": "ChavesBusca",
+     "com_nota": false,
+     "linhas": 0
+    },
+    {
+     "aba": "Ranking",
+     "com_nota": true,
+     "linhas": 5568
+    }
+   ],
+   "escala_original": {
+    "endividamento": "fracao",
+    "poupanca_corrente": "fracao",
+    "liquidez": "fracao"
+   },
+   "colunas": {
+    "codigo_ibge": {
+     "indice": 0,
+     "cabecalho": "codigo municipio completo"
+    },
+    "capag": {
+     "indice": 3,
+     "cabecalho": "70 95 capag"
+    },
+    "endividamento": {
+     "indice": 4,
+     "cabecalho": "6 10 indicador 1"
+    },
+    "nota_endividamento": {
+     "indice": 5,
+     "cabecalho": "7 11 nota 1"
+    },
+    "poupanca_corrente": {
+     "indice": 6,
+     "cabecalho": "35 49 indicador 2"
+    },
+    "nota_poupanca_corrente": {
+     "indice": 7,
+     "cabecalho": "37 50 nota 2"
+    },
+    "liquidez": {
+     "indice": 8,
+     "cabecalho": "64 88 indicador 3"
+    },
+    "nota_liquidez": {
+     "indice": 9,
+     "cabecalho": "67 89 nota 3"
+    },
+    "qualidade_informacao": {
+     "indice": 10,
+     "cabecalho": "icf"
+    },
+    "observacao": {
+     "indice": 11,
+     "cabecalho": "observacao"
+    },
+    "origem_nota": {
+     "indice": 12,
+     "cabecalho": "dca obrigatoria true origem da nota final"
+    }
+   }
+  },
+  "versao": 2
  }
 }

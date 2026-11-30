@@ -5558,8 +5558,8 @@
   "5222302": "90002073692"
  },
  "ultima_execucao": {
-  "novas": 1,
-  "mantidas": 5554,
+  "novas": 0,
+  "mantidas": 5555,
   "ufs": {
    "AC/2024": "sem alterações",
    "AL/2024": "sem alterações",
@@ -5572,7 +5572,7 @@
    "MA/2024": "sem alterações",
    "MG/2024": "sem alterações",
    "MS/2024": "sem alterações",
-   "MT/2024": "1/1 via range, ~0.9 MB, 7s",
+   "MT/2024": "sem alterações",
    "PA/2024": "sem alterações",
    "PB/2024": "sem alterações",
    "PE/2024": "sem alterações",
