@@ -1,5 +1,5 @@
 {
- "via_depara": 5554,
+ "via_depara": 5556,
  "via_nome": [
   {
    "sg_ue": "73709",
@@ -36,11 +36,6 @@
    "nome": "Equador"
   },
   {
-   "ibge": "2412559",
-   "uf": "RN",
-   "nome": "São Miguel do Gostoso"
-  },
-  {
    "ibge": "2605459",
    "uf": "PE",
    "nome": "Fernando de Noronha"
@@ -71,11 +66,6 @@
    "nome": "Narandiba"
   },
   {
-   "ibge": "3551207",
-   "uf": "SP",
-   "nome": "Sarutaiá"
-  },
-  {
    "ibge": "5200852",
    "uf": "GO",
    "nome": "Americano do Brasil"
@@ -86,7 +76,7 @@
    "nome": "Iporá"
   }
  ],
- "total_municipios_com_prefeito": 5555,
+ "total_municipios_com_prefeito": 5557,
  "votos_carregados": true,
  "bens_carregados": true,
  "historico_carregado": true
