@@ -1,5 +1,5 @@
 {
- "via_depara": 5556,
+ "via_depara": 5555,
  "via_nome": [
   {
    "sg_ue": "73709",
@@ -66,6 +66,11 @@
    "nome": "Narandiba"
   },
   {
+   "ibge": "3543006",
+   "uf": "SP",
+   "nome": "Ribeirão Branco"
+  },
+  {
    "ibge": "5200852",
    "uf": "GO",
    "nome": "Americano do Brasil"
@@ -76,7 +81,7 @@
    "nome": "Iporá"
   }
  ],
- "total_municipios_com_prefeito": 5557,
+ "total_municipios_com_prefeito": 5556,
  "votos_carregados": true,
  "bens_carregados": true,
  "historico_carregado": true

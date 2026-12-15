@@ -3738,7 +3738,6 @@
   "3542701": "250002230348",
   "3542800": "250002292308",
   "3542909": "250002074644",
-  "3543006": "250002016322",
   "3543105": "250002048320",
   "3543204": "250002044642",
   "3543238": "250002345254",
@@ -5560,8 +5559,8 @@
   "5222302": "90002073692"
  },
  "ultima_execucao": {
-  "novas": 7,
-  "mantidas": 5550,
+  "novas": 0,
+  "mantidas": 5556,
   "ufs": {
    "AC/2024": "sem alterações",
    "AL/2024": "sem alterações",
@@ -5571,8 +5570,8 @@
    "CE/2024": "sem alterações",
    "ES/2024": "sem alterações",
    "GO/2024": "sem alterações",
-   "MA/2024": "1/1 via range, ~1.2 MB, 11s",
-   "MG/2024": "3/3 via range, ~5.3 MB, 13s",
+   "MA/2024": "sem alterações",
+   "MG/2024": "sem alterações",
    "MS/2024": "sem alterações",
    "MT/2024": "sem alterações",
    "PA/2024": "sem alterações",
@@ -5581,13 +5580,13 @@
    "PI/2024": "sem alterações",
    "PR/2024": "sem alterações",
    "RJ/2024": "sem alterações",
-   "RN/2024": "1/1 via range, ~0.7 MB, 7s",
+   "RN/2024": "sem alterações",
    "RO/2024": "sem alterações",
    "RR/2024": "sem alterações",
    "RS/2024": "sem alterações",
    "SC/2024": "sem alterações",
    "SE/2024": "sem alterações",
-   "SP/2024": "2/2 via range, ~5.7 MB, 13s",
+   "SP/2024": "sem alterações",
    "TO/2024": "sem alterações"
   },
   "interrompido": false
